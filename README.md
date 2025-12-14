@@ -58,7 +58,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/husnaintajs-projects/v0-audio-latency-tester](https://vercel.com/husnaintajs-projects/v0-audio-latency-tester)**
+**[https://audio-latency-tester.vercel.app/](https://audio-latency-tester.vercel.app/)**
 
 ### Build your app
 
