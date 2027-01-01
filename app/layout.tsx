@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Audio Latency Tester",
   description: "Test your headphones and speakers audio latency by tapping along to a beat",
   generator: "v0.app",
+  verification: {
+    google: "3yPLmWy9Xnp4tZPSjg5zvRzeeEo2bNVFAZ7deEKBZjA",
+  },
   icons: {
     icon: [
       {
